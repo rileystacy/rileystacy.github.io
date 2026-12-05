@@ -14,7 +14,7 @@ author:
   photo: /assets/img/profile.jpg
   email: rs4142@barnard.edu
   # Leave any of these blank ("") to hide that button.
-  cv: ""                     # e.g. /assets/pdf/CV.pdf
+  cv: /CV.pdf
   scholar: https://scholar.google.com/citations?user=LuUBfyAAAAAJ
   github: ""                 # GitHub username, e.g. rileystacy
   linkedin: https://www.linkedin.com/in/riley-stacy
@@ -26,9 +26,6 @@ nav:
     url: /#research
   - title: Publications
     url: /#publications
-  - title: CV
-    url: /CV.pdf
-    new_tab: true      # opens the PDF in a new browser tab
 
 markdown: kramdown
 exclude: [README.md, Gemfile, Gemfile.lock, IMG_*]
