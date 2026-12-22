@@ -178,3 +178,6 @@ footer .updated { margin-left: auto; }
 
 /* Research paragraph runs the full content width (under the photo column too) */
 #research .prose { max-width: none; }
+
+/* space between name and bio when the role line is hidden */
+.hero h1 + .bio { margin-top: 20px; }

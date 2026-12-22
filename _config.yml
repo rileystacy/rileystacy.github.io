@@ -10,7 +10,7 @@ url: https://rileystacy.github.io
 author:
   name: Riley Stacy          # big heading on the home page
   short_name: Riley Stacy    # bolded automatically in publication author lists
-  role: Undergraduate, Barnard College of Columbia University
+  role: ""                   # line under your name; blank hides it
   photo: /assets/img/profile.jpg
   email: rs4142@barnard.edu
   # Leave any of these blank ("") to hide that button.
